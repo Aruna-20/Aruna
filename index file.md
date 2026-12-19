@@ -1,0 +1,7 @@
+- Created the main frontend using HTML, CSS, and JavaScript.
+- Designed a professional login page.
+- Added a responsive dashboard layout with sidebar and top navigation.
+- Created dashboard sections for CRM, Projects, Team, Billing, and Settings.
+- Added forms, modals, and interactive UI elements.
+- Integrated frontend JavaScript with backend API endpoints.
+- Improved the overall user interface and user experience.
